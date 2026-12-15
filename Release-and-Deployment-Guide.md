@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Release-and-Deployment-Guide-dark.png">
-  <img alt="Release & Deployment Guide" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Release-and-Deployment-Guide-light.png">
-</picture>
+<kbd>📍 Build · 4 of 4</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 🚀 How a change reaches main, and what is not connected yet.
+
+<kbd>PR only</kbd> <kbd>6 checks</kbd> <kbd>Squash merge</kbd>
 
 How a change reaches `main` today, and what is planned for deployment. Canonical sources: [DOC-51](https://github.com/osozzz/Portfolio/blob/main/docs/04-technical-architecture/DOC-51-repository-cicd-developer-experience-implementation.md) and [DOC-48](https://github.com/osozzz/Portfolio/blob/main/docs/04-technical-architecture/DOC-48-infrastructure-environments-dns-deployment-architecture.md).
 
@@ -28,7 +29,4 @@ These steps are designed in the docs but not connected yet. Do not rely on them 
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Local-Development-Quickstart">Local Development Quickstart</a></td>
-<td align="right"><a href="Troubleshooting">Troubleshooting</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Local-Development-Quickstart">Local Development Quickstart</a> &nbsp;·&nbsp; <kbd>⌂</kbd> <a href="Home">Home</a> &nbsp;·&nbsp; <kbd>→</kbd> <a href="Troubleshooting">Troubleshooting</a></p>

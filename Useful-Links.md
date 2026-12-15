@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Useful-Links-dark.png">
-  <img alt="Useful Links" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Useful-Links-light.png">
-</picture>
+<kbd>📍 Help · 2 of 4</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 🔗 Docs, tools and dashboards in one place.
 
 ## Repository
 
@@ -23,7 +22,4 @@
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Troubleshooting">Troubleshooting</a></td>
-<td align="right"><a href="Glossary">Glossary</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Troubleshooting">Troubleshooting</a> &nbsp;·&nbsp; <kbd>⌂</kbd> <a href="Home">Home</a> &nbsp;·&nbsp; <kbd>→</kbd> <a href="Glossary">Glossary</a></p>

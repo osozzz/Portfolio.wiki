@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Project-Overview-dark.png">
-  <img alt="Project Overview" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Project-Overview-light.png">
-</picture>
+<kbd>📍 Start · 2 of 3</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 🎯 What the project is, who it is for and what it is not.
+
+<kbd>Portfolio</kbd> <kbd>ES / EN</kbd> <kbd>Widgets</kbd>
 
 alejosorno.space is Alejandro Osorno's personal identity on the web: a professional portfolio with the feel of a calm, spatial console interface. It can link to Sutura Studios, but it is not Sutura's site.
 
@@ -25,7 +26,4 @@ The full requirement set is indexed in [the SRS index (DOC-52)](https://github.c
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Start-Here">Start Here</a></td>
-<td align="right"><a href="Roadmap">Roadmap</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Start-Here">Start Here</a> &nbsp;·&nbsp; <kbd>⌂</kbd> <a href="Home">Home</a> &nbsp;·&nbsp; <kbd>→</kbd> <a href="Roadmap">Roadmap</a></p>

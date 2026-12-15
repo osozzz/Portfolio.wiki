@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Troubleshooting-dark.png">
-  <img alt="Troubleshooting" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Troubleshooting-light.png">
-</picture>
+<kbd>📍 Help · 1 of 4</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 🩺 Known problems and how to fix them.
+
+<kbd>Setup</kbd> <kbd>Build</kbd> <kbd>CI</kbd>
 
 Common problems and their fixes. If a fix here contradicts the README or `/docs`, those win.
 
@@ -20,7 +21,4 @@ Common problems and their fixes. If a fix here contradicts the README or `/docs`
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Release-and-Deployment-Guide">Release & Deployment Guide</a></td>
-<td align="right"><a href="Useful-Links">Useful Links</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Release-and-Deployment-Guide">Release & Deployment Guide</a> &nbsp;·&nbsp; <kbd>⌂</kbd> <a href="Home">Home</a> &nbsp;·&nbsp; <kbd>→</kbd> <a href="Useful-Links">Useful Links</a></p>

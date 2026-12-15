@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Design-System-at-a-Glance-dark.png">
-  <img alt="Design System at a Glance" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Design-System-at-a-Glance-light.png">
-</picture>
+<kbd>📍 Build · 2 of 4</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 🎨 The visual language in one page.
+
+<kbd>Tokens</kbd> <kbd>Storybook</kbd> <kbd>WCAG 2.2 AA</kbd>
 
 The visual language in one page. Tokens live in `src/styles/tokens.css`; components can be previewed with `pnpm storybook`.
 
@@ -21,7 +22,4 @@ Built so far: the tokens, `Surface`, `Button` and `WidgetShell`, each with compo
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Architecture-at-a-Glance">Architecture at a Glance</a></td>
-<td align="right"><a href="Local-Development-Quickstart">Local Development Quickstart</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Architecture-at-a-Glance">Architecture at a Glance</a> &nbsp;·&nbsp; <kbd>⌂</kbd> <a href="Home">Home</a> &nbsp;·&nbsp; <kbd>→</kbd> <a href="Local-Development-Quickstart">Local Development Quickstart</a></p>

@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Start-Here-dark.png">
-  <img alt="Start Here" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Start-Here-light.png">
-</picture>
+<kbd>📍 Start · 1 of 3</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 🧭 The five-minute orientation.
+
+<kbd>README</kbd> <kbd>STATUS</kbd> <kbd>CONTRIBUTING</kbd>
 
 A short path for a first visit. Each step links to the canonical source.
 
@@ -19,7 +20,4 @@ Rules worth knowing early:
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Home">Home</a></td>
-<td align="right"><a href="Project-Overview">Project Overview</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Home">Home</a> &nbsp;·&nbsp; <kbd>→</kbd> <a href="Project-Overview">Project Overview</a></p>

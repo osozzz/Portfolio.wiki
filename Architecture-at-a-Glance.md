@@ -1,7 +1,8 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Architecture-at-a-Glance-dark.png">
-  <img alt="Architecture at a Glance" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Architecture-at-a-Glance-light.png">
-</picture>
+<kbd>📍 Build · 1 of 4</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 🏗️ How the app is built, layer by layer.
+
+<kbd>Astro 7</kbd> <kbd>React islands</kbd> <kbd>Supabase</kbd> <kbd>Vercel</kbd>
 
 A summary of [DOC-41, the technical blueprint](https://github.com/osozzz/Portfolio/blob/main/docs/04-technical-architecture/DOC-41-technical-architecture-master-blueprint.md). Details live in DOC-42 to DOC-51.
 
@@ -24,7 +25,4 @@ Server-only code lives under `src/lib/server/`; lint and the build fail if it re
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Roadmap">Roadmap</a></td>
-<td align="right"><a href="Design-System-at-a-Glance">Design System at a Glance</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Roadmap">Roadmap</a> &nbsp;·&nbsp; <kbd>⌂</kbd> <a href="Home">Home</a> &nbsp;·&nbsp; <kbd>→</kbd> <a href="Design-System-at-a-Glance">Design System at a Glance</a></p>

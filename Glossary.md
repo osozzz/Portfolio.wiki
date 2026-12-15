@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Glossary-dark.png">
-  <img alt="Glossary" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Glossary-light.png">
-</picture>
+<kbd>📍 Help · 3 of 4</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 📖 Terms used across the project.
 
 | Term | Meaning | Source |
 |---|---|---|
@@ -20,7 +19,4 @@
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Useful-Links">Useful Links</a></td>
-<td align="right"><a href="FAQ">FAQ</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Useful-Links">Useful Links</a> &nbsp;·&nbsp; <kbd>⌂</kbd> <a href="Home">Home</a> &nbsp;·&nbsp; <kbd>→</kbd> <a href="FAQ">FAQ</a></p>

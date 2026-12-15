@@ -1,23 +1,23 @@
-### [Portfolio Wiki](Home)
+### 🏠 [Portfolio Wiki](Home)
 
 <sub>alejosorno.space</sub>
 
 #### Start
 
-- [Start Here](Start-Here)
-- [Project Overview](Project-Overview)
-- [Roadmap](Roadmap)
+- 🧭 [Start Here](Start-Here)
+- 🎯 [Project Overview](Project-Overview)
+- 🗺️ [Roadmap](Roadmap)
 
 #### Build
 
-- [Architecture at a Glance](Architecture-at-a-Glance)
-- [Design System at a Glance](Design-System-at-a-Glance)
-- [Local Development Quickstart](Local-Development-Quickstart)
-- [Release & Deployment Guide](Release-and-Deployment-Guide)
+- 🏗️ [Architecture](Architecture-at-a-Glance)
+- 🎨 [Design System](Design-System-at-a-Glance)
+- 💻 [Quickstart](Local-Development-Quickstart)
+- 🚀 [Release & Deployment](Release-and-Deployment-Guide)
 
 #### Help
 
-- [Troubleshooting](Troubleshooting)
-- [Useful Links](Useful-Links)
-- [Glossary](Glossary)
-- [FAQ](FAQ)
+- 🩺 [Troubleshooting](Troubleshooting)
+- 🔗 [Useful Links](Useful-Links)
+- 📖 [Glossary](Glossary)
+- 💬 [FAQ](FAQ)

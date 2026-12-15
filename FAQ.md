@@ -1,7 +1,6 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/FAQ-dark.png">
-  <img alt="FAQ" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/FAQ-light.png">
-</picture>
+<kbd>📍 Help · 4 of 4</kbd> <kbd>V0 · Sprint 0</kbd>
+
+> 💬 Quick answers.
 
 Is the site live?
 Not yet. V0 is the foundation; the public launch is V1.0. See [Roadmap](Roadmap).
@@ -29,7 +28,4 @@ The repository has no open-source license; all rights are reserved unless a file
 
 <br>
 
-<table><tr>
-<td align="left">← <a href="Glossary">Glossary</a></td>
-<td align="right"><a href="Home">Home</a> →</td>
-</tr></table>
+<p align="right"><kbd>←</kbd> <a href="Glossary">Glossary</a> &nbsp;·&nbsp; <kbd>⌂</kbd> <a href="Home">Home</a></p>
