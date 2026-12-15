@@ -1,0 +1,1 @@
+This Wiki is a help and navigation layer. The source of truth is [/docs](https://github.com/osozzz/Portfolio/blob/main/docs/README.md) and the approved ADRs; if a page here disagrees with them, the docs win ([DOC-51 §25A](https://github.com/osozzz/Portfolio/blob/main/docs/04-technical-architecture/DOC-51-repository-cicd-developer-experience-implementation.md)).
