@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Local-Development-Quickstart-dark.png">
+  <img alt="Local Development Quickstart" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Local-Development-Quickstart-light.png">
+</picture>
+
 The full reference is the [Local development section of the README](https://github.com/osozzz/Portfolio/blob/main/README.md#local-development). This is the short version.
 
 ## You need
@@ -31,3 +36,10 @@ pnpm verify:standard   # FAST plus build, Storybook, budgets, smoke and accessib
 | `pnpm cv:build` | Generate the CV PDFs (needs `uv`; see [cv/README.md](https://github.com/osozzz/Portfolio/blob/main/cv/README.md)) |
 
 Something failing? See [Troubleshooting](Troubleshooting).
+
+<br>
+
+<table><tr>
+<td align="left">← <a href="Design-System-at-a-Glance">Design System at a Glance</a></td>
+<td align="right"><a href="Release-and-Deployment-Guide">Release & Deployment Guide</a> →</td>
+</tr></table>

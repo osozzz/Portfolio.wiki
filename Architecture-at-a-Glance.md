@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Architecture-at-a-Glance-dark.png">
+  <img alt="Architecture at a Glance" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Architecture-at-a-Glance-light.png">
+</picture>
+
 A summary of [DOC-41, the technical blueprint](https://github.com/osozzz/Portfolio/blob/main/docs/04-technical-architecture/DOC-41-technical-architecture-master-blueprint.md). Details live in DOC-42 to DOC-51.
 
 | Layer | Choice | Source |
@@ -16,3 +21,10 @@ A summary of [DOC-41, the technical blueprint](https://github.com/osozzz/Portfol
 | Browsers | Chrome/Edge 111, Firefox 114, Safari/iOS 16.4 | [DOC-50 §31](https://github.com/osozzz/Portfolio/blob/main/docs/04-technical-architecture/DOC-50-testing-quality-engineering-strategy.md) |
 
 Server-only code lives under `src/lib/server/`; lint and the build fail if it reaches the browser ([DOC-42 §13](https://github.com/osozzz/Portfolio/blob/main/docs/04-technical-architecture/DOC-42-frontend-architecture-rendering-state-boundaries.md)).
+
+<br>
+
+<table><tr>
+<td align="left">← <a href="Roadmap">Roadmap</a></td>
+<td align="right"><a href="Design-System-at-a-Glance">Design System at a Glance</a> →</td>
+</tr></table>

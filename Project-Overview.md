@@ -1,4 +1,9 @@
-**alejosorno.space** is Alejandro Osorno's personal identity on the web: a professional portfolio with the feel of a calm, spatial console interface. It can link to Sutura Studios, but it is not Sutura's site.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Project-Overview-dark.png">
+  <img alt="Project Overview" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Project-Overview-light.png">
+</picture>
+
+alejosorno.space is Alejandro Osorno's personal identity on the web: a professional portfolio with the feel of a calm, spatial console interface. It can link to Sutura Studios, but it is not Sutura's site.
 
 ## What it is
 
@@ -17,3 +22,10 @@ Audiences and personas: [DOC-03](https://github.com/osozzz/Portfolio/blob/main/d
 ## Requirements
 
 The full requirement set is indexed in [the SRS index (DOC-52)](https://github.com/osozzz/Portfolio/blob/main/docs/01-product/DOC-52-software-requirements-specification-index.md).
+
+<br>
+
+<table><tr>
+<td align="left">← <a href="Start-Here">Start Here</a></td>
+<td align="right"><a href="Roadmap">Roadmap</a> →</td>
+</tr></table>

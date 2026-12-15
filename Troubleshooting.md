@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Troubleshooting-dark.png">
+  <img alt="Troubleshooting" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Troubleshooting-light.png">
+</picture>
+
 Common problems and their fixes. If a fix here contradicts the README or `/docs`, those win.
 
 | Symptom | Cause | Fix |
@@ -12,3 +17,10 @@ Common problems and their fixes. If a fix here contradicts the README or `/docs`
 | The build fails with "El target del cliente es …" | The client build target drifted from the DOC-50 browser floor | See [DOC-50 §31](https://github.com/osozzz/Portfolio/blob/main/docs/04-technical-architecture/DOC-50-testing-quality-engineering-strategy.md) and `browser-floor.mjs` |
 | The local stack behaves oddly after switching worktrees | Worktrees share one Supabase stack | `pnpm db:stop` before switching |
 | `pnpm cv:build` cannot find RenderCV | `uv` is not installed | Install `uv` (see [cv/README.md](https://github.com/osozzz/Portfolio/blob/main/cv/README.md)) |
+
+<br>
+
+<table><tr>
+<td align="left">← <a href="Release-and-Deployment-Guide">Release & Deployment Guide</a></td>
+<td align="right"><a href="Useful-Links">Useful Links</a> →</td>
+</tr></table>

@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Design-System-at-a-Glance-dark.png">
+  <img alt="Design System at a Glance" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Design-System-at-a-Glance-light.png">
+</picture>
+
 The visual language in one page. Tokens live in `src/styles/tokens.css`; components can be previewed with `pnpm storybook`.
 
 | Topic | Summary | Source |
@@ -13,3 +18,10 @@ The visual language in one page. Tokens live in `src/styles/tokens.css`; compone
 | Accessibility | WCAG 2.2 AA | [DOC-11](https://github.com/osozzz/Portfolio/blob/main/docs/01-product/DOC-11-accessibility-inclusive-experience.md) |
 
 Built so far: the tokens, `Surface`, `Button` and `WidgetShell`, each with component tests and a Storybook docs page.
+
+<br>
+
+<table><tr>
+<td align="left">← <a href="Architecture-at-a-Glance">Architecture at a Glance</a></td>
+<td align="right"><a href="Local-Development-Quickstart">Local Development Quickstart</a> →</td>
+</tr></table>

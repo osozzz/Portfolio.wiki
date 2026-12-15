@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Glossary-dark.png">
+  <img alt="Glossary" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Glossary-light.png">
+</picture>
+
 | Term | Meaning | Source |
 |---|---|---|
 | ADR | Architecture Decision Record: a short, numbered decision in `docs/decisions` | [ADR template](https://github.com/osozzz/Portfolio/blob/main/docs/decisions/ADR-TEMPLATE.md) |
@@ -12,3 +17,10 @@
 | Token | A named design value (color, spacing, radius, motion) in `tokens.css` | [DOC-38](https://github.com/osozzz/Portfolio/blob/main/docs/03-visual-design/DOC-38-geometry-spacing-layout-tokens.md) |
 | V0 gate | The architecture prototypes that must pass before V1.0 work | [#95](https://github.com/osozzz/Portfolio/issues/95) |
 | Widget / Widget Field | A sized card on Home / the personalized grid that holds them | [DOC-25](https://github.com/osozzz/Portfolio/blob/main/docs/02-interface-architecture/DOC-25-widget-system.md), [ADR-001](https://github.com/osozzz/Portfolio/blob/main/docs/decisions/ADR-001-controlled-widget-field-personalization.md) |
+
+<br>
+
+<table><tr>
+<td align="left">← <a href="Useful-Links">Useful Links</a></td>
+<td align="right"><a href="FAQ">FAQ</a> →</td>
+</tr></table>

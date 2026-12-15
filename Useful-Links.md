@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Useful-Links-dark.png">
+  <img alt="Useful Links" src="https://raw.githubusercontent.com/wiki/osozzz/Portfolio/images/Useful-Links-light.png">
+</picture>
+
 ## Repository
 
 - [Documentation index](https://github.com/osozzz/Portfolio/blob/main/docs/README.md) and [master guide (DOC-00)](https://github.com/osozzz/Portfolio/blob/main/docs/00-project/DOC-00-master-guide.md)
@@ -15,3 +20,10 @@
 - [RenderCV docs](https://docs.rendercv.com)
 - [Vitest](https://vitest.dev) and [Playwright](https://playwright.dev)
 - [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+
+<br>
+
+<table><tr>
+<td align="left">← <a href="Troubleshooting">Troubleshooting</a></td>
+<td align="right"><a href="Glossary">Glossary</a> →</td>
+</tr></table>
